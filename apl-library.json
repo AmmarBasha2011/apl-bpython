@@ -1,0 +1,20 @@
+{
+  "name": "bpython",
+  "package": "bpython",
+  "version": "1.0.0",
+  "title": "مكتبة bpython — مكتبة bpdb للغة APL للغة APL",
+  "description": "مكتبة bpdb للغة APL. كلمات عربية للغة APL تلف حزمة bpdb.",
+  "entry": "bpython_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bpython"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bpython"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bpython"
+}
